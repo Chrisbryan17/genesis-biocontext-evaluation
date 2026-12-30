@@ -1,0 +1,40 @@
+{
+    "scope":  "Standalone source-only evaluation snapshot; no records, model parameters or biological inputs",
+    "files":  [
+                  {
+                      "path":  "LICENSE",
+                      "sha256":  "2dd0bc5f907a2bb6b17f05ec259a2d65b958d54aa8dca763c303c12b90fab54f",
+                      "bytes":  2052
+                  },
+                  {
+                      "path":  "partial_label_audit.py",
+                      "sha256":  "eaf521bb92487a103dd70f81ed015a9d34908170ce04ea559b70375bebd00f8b",
+                      "bytes":  3563
+                  },
+                  {
+                      "path":  "README.md",
+                      "sha256":  "a5179e9688bc3ab5b8008d7ba3c6aeac2b022547cd145509bf459672de9668ae",
+                      "bytes":  4118
+                  },
+                  {
+                      "path":  "requirements.txt",
+                      "sha256":  "ccc0d643efa9b0a5c0287ed8974722c59f51bccf287827f35530742accdf6393",
+                      "bytes":  11
+                  },
+                  {
+                      "path":  "runtime.py",
+                      "sha256":  "6304f3aa136ce04605aec490275e4bd8255a6e5c19c8eca893ae38e0ff6a9823",
+                      "bytes":  3569
+                  },
+                  {
+                      "path":  "run_checks.py",
+                      "sha256":  "fe1fd31b4caa3117eeb2f8156dde5f90965470a7c7aa9bccd2b80a168e4b8f9d",
+                      "bytes":  961
+                  },
+                  {
+                      "path":  "test_runtime.py",
+                      "sha256":  "a422c11676f94d767cc4b7e4be82661194837ea1bf3cd6e267a8e832bf72d807",
+                      "bytes":  2456
+                  }
+              ]
+}
